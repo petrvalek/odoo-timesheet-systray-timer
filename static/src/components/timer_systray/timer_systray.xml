@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="hr_timesheet_systray_timer.TimerSystray">
+        <div class="o_systray_timer d-flex align-items-center" t-if="state.isRunning">
+            <button class="o_timer_stop_btn me-2" t-on-click="() => this.stopTimer()" title="Stop timer">
+                <i class="fa fa-stop-circle"/>
+            </button>
+            <div class="o_timer_body" t-on-click="() => this.openTask()" title="Otevřít úkol">
+                <div class="o_timer_row_top">
+                    <i class="fa fa-clock-o o_timer_icon me-1"/>
+                    <span class="o_timer_time" t-esc="formatTime(state.elapsed)"/>
+                </div>
+                <div class="o_timer_row_bottom" t-if="state.taskName">
+                    <span class="o_timer_task" t-esc="state.taskName"/>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

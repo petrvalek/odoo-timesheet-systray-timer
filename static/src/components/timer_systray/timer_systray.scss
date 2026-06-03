@@ -1,0 +1,93 @@
+.o_systray_timer {
+    padding: 0 10px;
+    height: 100%;
+    color: white !important;
+
+    * {
+        color: white !important;
+    }
+
+    .o_timer_body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-width: 0;
+        cursor: pointer;
+        border-radius: 4px;
+        padding: 2px 5px;
+        transition: background 0.15s ease;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .o_timer_row_top {
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+
+            .o_timer_icon {
+                opacity: 0.8;
+                font-size: 0.85em;
+            }
+
+            .o_timer_time {
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+                letter-spacing: 0.04em;
+                font-size: 0.95em;
+            }
+        }
+
+        .o_timer_row_bottom {
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            max-width: 200px;
+
+            @media (max-width: 768px) {
+                display: none;
+            }
+
+            .o_timer_project {
+                font-size: 0.75em;
+                font-weight: 500;
+                opacity: 0.85;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 120px;
+            }
+
+            .o_timer_sep {
+                font-size: 0.75em;
+                opacity: 0.5;
+                flex-shrink: 0;
+            }
+
+            .o_timer_task {
+                font-size: 0.75em;
+                opacity: 0.7;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 100px;
+            }
+        }
+    }
+
+    .o_timer_stop_btn {
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+        padding: 4px 8px;
+        cursor: pointer;
+        flex-shrink: 0;
+        font-size: 1.1em;
+
+        &:hover {
+            background: rgba(220, 53, 69, 0.85);
+            border-color: transparent;
+        }
+    }
+}
